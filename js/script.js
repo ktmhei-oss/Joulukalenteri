@@ -16,14 +16,12 @@ const tasks = {
     15: '<img src="image/rovaniemi.jpg" alt="rovaniemi" width="500"><br>🎄 Tiesitkö? Suomessa joulupukin virallinen kotipaikka on Rovaniemi, ja siellä käy joka vuosi tuhansia vierailijoita ympäri maailmaa!',
     16: 'Pulma: 4 × 4?<br><input type="text" id="pulmaVastaus"><button onclick="tarkistaPulma()">Tarkista</button><div id="pulmaTulos"></div>',
     17: 'Katso jouluvaloja ✨',
-    18: '<h1>60 years of an iconic hater</h1>
+    18: '60 years of an iconic hater>
     <img src="https://64.media.tumblr.com/f3c4d973a08daf1ba14bfe9ec84f3c17/15566fa78b54b2dc-b7/s540x810/a7b14afcbdc0e755dfd77414ec4b0e9241561494.gifv">
-    <p>
-        Tiesitkö että Dr. Seussin kirjaan perustuva elokuva sai ensi-iltansa 18.12.1966? 
+    Tiesitkö että Dr. Seussin kirjaan perustuva elokuva sai ensi-iltansa 18.12.1966? 
         <br><br>Nyt tiedät.
         <br><br>Juhli siis Grinchin syntymäpäivää! 
-        <br> Pukeudu vihreään, kaiva tonttulakki korville ja katso vuoden 1966 klassikko "How the Grinch Stole Christmas!" 
-    </p>',
+        <br> Pukeudu vihreään, kaiva tonttulakki korville ja katso vuoden 1966 klassikko "How the Grinch Stole Christmas!" ',
     19: '<img src="image/piparkakku.jpg" alt="piparkakku" width="500"><br>🍪 Leivo jotain hyvää!',
     20: 'Käy ulkona 🌳',
     21: '<img src="image/poro.jpg" alt="poro" width="500"><br>🦌 Tiesitkö? Joulupukin porojen nimet ovat Rudolf, Dasher, Dancer, Prancer, Vixen, Comet, Cupid, Donner ja Blitzen!',
