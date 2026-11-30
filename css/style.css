@@ -1,0 +1,64 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    color: white;
+
+    background-image: url("../image/joulu.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 50px;
+    text-shadow: 2px 2px 10px black;
+}
+
+.calendar {
+    display: grid;
+    grid-template-columns: repeat(6, 100px);
+    gap: 15px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.door {
+    width: 100px;
+    height: 100px;
+    background-color: rgba(139, 0, 0, 0.9);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    transition: all 0.3s ease;
+}
+
+.door:hover {
+    transform: scale(1.08);
+    background-color: red;
+}
+
+.open {
+    background-color: green;
+}
+
+#message {
+    margin-top: 30px;
+    padding: 15px 20px;
+    background-color: rgba(0, 0, 0, 0.7);
+    color: white;
+    border-radius: 10px;
+    display: inline-block;
+    font-size: 24px;
+    font-weight: bold;
+}
