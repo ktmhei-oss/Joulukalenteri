@@ -6,7 +6,7 @@ const tasks = {
     5: 'Käy kävelyllä 🚶',
     6:  `<img src="https://upload.wikimedia.org/wikipedia/commons/f/f0/Suomineito_%281906%29.jpg?utm_source=fi.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" alt="neito" width="200"><br>
     Suomi juhlii tänä vuonna 109 vuotta itsenäisyyttä!
-        <br><br>Nauti juhlahumusta kera Linnan boolin sekä kerää ikonisimmat hetket Itsenäisyyspäivän Bingon parissa.
+        <br><br>Nauti juhlahumusta kera Linnan boolin sekä kerää ikonisimmat hetket Itsenäisyyspäivän Bingoon.
         <br><br> Hyvää itsenäisyyspäivää!`,
     7: '<img src="image/kakku.jpg" alt="kakku" width="500"><br>🎉 Rey ja Amritin syntymäpäivä! Paljon onnea! 🎂',
     8: 'Keksi oma jouluruoka! Kerro sen nimi ja ainekset 🍽️',
@@ -14,9 +14,9 @@ const tasks = {
     10: '<img src="image/nobel.jpg" alt="nobel" width="500"><br>Nobelin päivä. 10.12. on Alfred Nobelin kuolinpäivä, jolloin jaetaan vuoden Nobel-palkinnot.',
     11: 'Lue kirjaa 10 minuuttia 📚',
     12:  '12 yötä jouluun; Nyt on erinomainen aika rakentaa oma piparkakkutalo, joka kestää jouluun saakka!'+
-        '<br><br>Ohjeet helppoon piparkakkutaloon löydät'+
-        '<a href= "https://www.valio.fi/reseptit/piparkakkutalo/"> täältä</a>.'+
-        'Lähes 100 vuotiaan ohjeen prinsessojen piparkakkutaikinaan löydät <a href="linkit/Piparitaikina.html"> täältä</a>! ',
+        '<br><br>Ohjeet helppoon piparkakkutaloon löydät '+
+        '<a href= "https://www.valio.fi/reseptit/piparkakkutalo/">täältä</a>.'+
+        ' Lähes 100 vuotiaan ohjeen prinsessojen piparkakkutaikinaan löydät <a href="linkit/Piparitaikina.html"> täältä</a>! ',
     13: '<img src="image/homealone.jpg" alt="homealone" width="500"><br>🎬 Jouluelokuvahaaste: valitse jouluelokuva, tee herkkuja ja vietä rento leffailta!',
     14:  'Kirjoita käsin  kirje tai joulutervehdys jollekulle 💌',
     15: '<img src="image/rovaniemi.jpg" alt="rovaniemi" width="500"><br>🎄 Tiesitkö? Suomessa joulupukin virallinen kotipaikka on Rovaniemi, ja siellä käy joka vuosi tuhansia vierailijoita ympäri maailmaa!',
