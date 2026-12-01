@@ -16,7 +16,7 @@ const tasks = {
     12:  '12 yötä jouluun; Nyt on erinomainen aika rakentaa oma piparkakkutalo, joka kestää jouluun saakka!'+
         '<br><br>Ohjeet helppoon piparkakkutaloon löydät'+
         '<a href= "https://www.valio.fi/reseptit/piparkakkutalo/"> täältä</a>.'+
-        'Lähes 100 vuotiaan ohjeen prinsessojen piparkakkutaikinaan löydät <a href="linkit/Piparitaikina.html"> täältä</a>!',
+        'Lähes 100 vuotiaan ohjeen prinsessojen piparkakkutaikinaan löydät <a href="linkit/Piparitaikina.html"> täältä</a>! ',
     13: '<img src="image/homealone.jpg" alt="homealone" width="500"><br>🎬 Jouluelokuvahaaste: valitse jouluelokuva, tee herkkuja ja vietä rento leffailta!',
     14:  'Kirjoita käsin  kirje tai joulutervehdys jollekulle 💌',
     15: '<img src="image/rovaniemi.jpg" alt="rovaniemi" width="500"><br>🎄 Tiesitkö? Suomessa joulupukin virallinen kotipaikka on Rovaniemi, ja siellä käy joka vuosi tuhansia vierailijoita ympäri maailmaa!',
