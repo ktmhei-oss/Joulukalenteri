@@ -3,7 +3,7 @@ const tasks = {
     2: '<img src="image/joulu.jpg" alt="joulu" width="500"><br>Kerro yksi hauska joulumuisto!🎅',
     3: '<img src="image/joulumeme.jpg" alt="joulumeme" width="500"><br>Kun luulet että joululoma alkaa huomenna mutta opettaja antaa vielä yhden projektin 😂',
     4: 'Syö pipari 🍪',
-    5: 'Käy kävelyllä 🚶',
+    5: '<img src="image/depressed.png" alt="Musta kissa joulutunnelmissa" width="500"><br>Kun opettaja sanoo, että joululomaan on vielä kolme viikkoa.',
     6:  `<img src="https://upload.wikimedia.org/wikipedia/commons/f/f0/Suomineito_%281906%29.jpg?utm_source=fi.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" alt="neito" width="200"><br>
     Suomi juhlii tänä vuonna 109 vuotta itsenäisyyttä!
         <br><br>Nauti juhlahumusta kera Linnan boolin sekä kerää ikonisimmat hetket Itsenäisyyspäivän Bingoon.
@@ -12,7 +12,7 @@ const tasks = {
     8: '<img src="image/jouluruoka.jpg" alt="jouluruoka" width="500"><br>Keksi oma jouluruoka! Kerro sen nimi ja ainekset 🍽️',
     9: '<img src="image/enkeli.jpg" alt="enkeli" width="500"><br>❄️ Haaste! Mene ulos ja tee yksi lumienkeli tai hyppää kolme kertaa hankeen! 😆',
     10: '<img src="image/nobel.jpg" alt="nobel" width="500"><br>Nobelin päivä. 10.12. on Alfred Nobelin kuolinpäivä, jolloin jaetaan vuoden Nobel-palkinnot.',
-    11: 'Lue kirjaa 10 minuuttia 📚',
+    11: '<img src="image/excited.png" alt="Innostunut kissa joulutunnelmissa" width="500"><br>En odota joulua yhtään.<br><strong>Minä 1. joulukuuta klo 00.01</strong>',
     12:  '12 yötä jouluun; Nyt on erinomainen aika rakentaa oma piparkakkutalo, joka kestää jouluun saakka!'+
         '<br><br>Ohjeet helppoon piparkakkutaloon löydät '+
         '<a href= "https://www.valio.fi/reseptit/piparkakkutalo/">täältä</a>.'+
@@ -21,7 +21,7 @@ const tasks = {
     14: '<img src="image/joulukirje.jpg" alt="joulukirje" width="500"><br>Kirjoita käsin  kirje tai joulutervehdys jollekulle 💌',
     15: '<img src="image/rovaniemi.jpg" alt="rovaniemi" width="500"><br>🎄 Tiesitkö? Suomessa joulupukin virallinen kotipaikka on Rovaniemi, ja siellä käy joka vuosi tuhansia vierailijoita ympäri maailmaa!',
     16: 'Pulma: 4 × 4?<br><input type="text" id="pulmaVastaus"><button onclick="tarkistaPulma()">Tarkista</button><div id="pulmaTulos"></div>',
-    17: 'Katso jouluvaloja ✨',
+    17: 'Venytä vartaloasi rauhallisesti 2 minuuttia 🧘',
     18: '<img src="https://64.media.tumblr.com/f3c4d973a08daf1ba14bfe9ec84f3c17/15566fa78b54b2dc-b7/s540x810/a7b14afcbdc0e755dfd77414ec4b0e9241561494.gif" alt="grinch" width="500">' +'<br>60 years of an iconic hater' +
         '<br>Tiesitkö että Dr. Seussin kirjaan perustuva elokuva sai ensi-iltansa 18.12.1966?' +
         '<br><br>Nyt tiedät.' + '<br><br>Juhli siis Grinchin syntymäpäivää!' + '<br> Pukeudu vihreään, kaiva tonttulakki korville ja katso vuoden 1966 klassikko "How the Grinch Stole Christmas!" ',
