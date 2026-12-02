@@ -62,3 +62,53 @@ h1 {
     font-size: 24px;
     font-weight: bold;
 }
+
+.eve-preview {
+    position: relative;
+    width: min(560px, 75vw);
+    height: 140px;
+    overflow: hidden;
+}
+
+.eve-sleigh {
+    position: absolute;
+    top: 12px;
+    left: -35%;
+    font-size: 38px;
+    white-space: nowrap;
+    animation: eve-fly 2s linear forwards;
+}
+
+.eve-gift {
+    position: absolute;
+    top: 24px;
+    left: 62%;
+    font-size: 30px;
+    opacity: 0;
+    animation: eve-drop 0.5s ease-in 1s forwards;
+}
+
+.eve-text {
+    position: absolute;
+    right: 0;
+    bottom: 12px;
+    left: 0;
+    opacity: 0;
+    animation: eve-reveal 0.4s ease-out 1.6s forwards;
+}
+
+@keyframes eve-fly { to { left: 100%; } }
+@keyframes eve-drop { to { opacity: 1; transform: translateY(55px); } }
+@keyframes eve-reveal { to { opacity: 1; } }
+
+@media (prefers-reduced-motion: reduce) {
+    .eve-sleigh,
+    .eve-gift,
+    .eve-text {
+        animation: none;
+        opacity: 1;
+    }
+
+    .eve-sleigh { left: 30%; }
+    .eve-gift { transform: translateY(55px); }
+}
