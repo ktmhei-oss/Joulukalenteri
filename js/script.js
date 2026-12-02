@@ -9,7 +9,7 @@ const tasks = {
         <br><br>Nauti juhlahumusta kera Linnan boolin sekä kerää ikonisimmat hetket Itsenäisyyspäivän Bingoon.
         <br><br> Hyvää itsenäisyyspäivää!`,
     7: '<img src="image/kakku.jpg" alt="kakku" width="500"><br>🎉 Rey ja Amritin syntymäpäivä! Paljon onnea! 🎂',
-    8: 'img src="image/jouluruoka.jpg" alt="jouluruoka" width="500"><br>Keksi oma jouluruoka! Kerro sen nimi ja ainekset 🍽️',
+    8: '<img src="image/jouluruoka.jpg" alt="jouluruoka" width="500"><br>Keksi oma jouluruoka! Kerro sen nimi ja ainekset 🍽️',
     9: '<img src="image/enkeli.jpg" alt="enkeli" width="500"><br>❄️ Haaste! Mene ulos ja tee yksi lumienkeli tai hyppää kolme kertaa hankeen! 😆',
     10: '<img src="image/nobel.jpg" alt="nobel" width="500"><br>Nobelin päivä. 10.12. on Alfred Nobelin kuolinpäivä, jolloin jaetaan vuoden Nobel-palkinnot.',
     11: 'Lue kirjaa 10 minuuttia 📚',
