@@ -57,7 +57,7 @@ doors.forEach((door) => {
             return;
         }
         const doorNumber = parseInt(door.textContent.trim(), 10);
-        if (currentMonth ===11) {
+        if (currentMonth !==11) {
            door.classList.add("open");
             message.innerHTML = tasks[doorNumber] || "";
         door.innerHTML = "🎁";
