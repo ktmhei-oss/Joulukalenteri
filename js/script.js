@@ -29,7 +29,7 @@ const tasks = {
     20: '<img src="image/unelmat.jpg" alt="unelmat" width="500"><br>Kirjoita 3 unelmaa tai tavoitetta vuodelle 2027 ✨',
     21: '<img src="image/poro.jpg" alt="poro" width="500"><br>🦌 Tiesitkö? Joulupukin porojen nimet ovat Rudolf, Dasher, Dancer, Prancer, Vixen, Comet, Cupid, Donner ja Blitzen!',
     22: '<img src="image/Talvipaivanseisaus.jpg" alt="Talvipaivanseisaus" width="500"><br>Talvipäivänseisaus on pohjoisella pallonpuoliskolla vuoden pimein päivä. Eli vuoden lyhin päivä ja pisin yö.',
-    23: 'Kerro läheiselle että välität ❤️',
+    23: '<div class="eve-preview"><span class="eve-sleigh" aria-hidden="true">🎅🛷🦌</span><span class="eve-gift" aria-hidden="true">🎁</span><span class="eve-text">Huomenna! Älä kurki vielä 😏</span></div>',
     24:  `<style>
     canvas#snow {
       position: fixed;
